@@ -1,0 +1,9 @@
+# Registry display text in the platform's other locales.
+#
+# The base fields -- SKILL.md's `description` and cerase.json's -- are the SOURCE
+# locale and are English; package_translations forbids a row for it, so this file
+# can only ever hold the others. It is registry metadata: the seeder keeps it out
+# of the bundle that ships to the agent.
+it:
+  display_name: "Controllo delle fatture fornitori"
+  description: "Usa quando la persona manda, inoltra o nomina una fattura ricevuta da un fornitore (un PDF, una fattura elettronica XML, una scansione, o una mail che ne porta una) e chiede di leggerla, controllarla o dire se si può pagare. Legge la fattura, ne riporta i dati (fornitore, numero, date, righe, imponibile, IVA, totale, scadenza, dati di pagamento, l'ordine o il documento di trasporto a cui si riferisce) e la controlla: i conti di ogni riga e dei totali, una seconda fattura con lo stesso numero, l'ordine o il preventivo a cui deve corrispondere, e dati bancari diversi da quelli delle fatture precedenti dello stesso fornitore. Chiude con cosa è in ordine e cosa verificare. Non paga e non registra nulla; una mail al fornitore su ciò che non torna viene preparata o inviata solo quando la persona la chiede, e aspetta la sua approvazione."

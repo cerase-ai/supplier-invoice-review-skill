@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "namespace": "studio.guidance",
+  "name": "supplier-invoice-review",
+  "type": "skill",
+  "display_name": "Supplier invoice review",
+  "description": "Use when the person sends, forwards or names an invoice received from a supplier (a PDF, an XML e-invoice, a scan, or a mail carrying one) and asks to read it, check it or say whether it can be paid. It reads the invoice, writes out its data (supplier, number, dates, lines, taxable amount, VAT, total, due date, payment details, the order or delivery note it refers to), and checks it: the arithmetic of every line and total, a second invoice with the same number, the order or quote it should match, and bank details that differ from the supplier's earlier invoices. It ends with what is in order and what to verify. It pays and registers nothing; a mail to the supplier about what does not match is drafted or sent only when the person asks for it, and waits for their approval.",
+  "license": "MIT"
+}
