@@ -1,6 +1,6 @@
 ---
 name: supplier-invoice-review
-description: "Use when the person sends, forwards or names an invoice received from a supplier (a PDF, an XML e-invoice, a scan, or a mail carrying one) and asks to read it, check it or say whether it can be paid. It reads the invoice, writes out its data (supplier, number, dates, lines, taxable amount, VAT, total, due date, payment details, the order or delivery note it refers to), and checks it: the arithmetic of every line and total, a second invoice with the same number, the order or quote it should match, and bank details that differ from the supplier's earlier invoices. It ends with what is in order and what to verify. It pays and registers nothing; a mail to the supplier about what does not match is drafted or sent only when the person asks for it, and waits for their approval."
+description: "Use when the person sends, forwards or names an invoice received from a supplier (a PDF, an XML e-invoice, a scan, or a mail carrying one) and asks to read it, check it or say whether it can be paid. It reads the invoice, writes out its data (supplier, number, dates, lines, taxable amount, VAT, total, due date, payment details, the order or delivery note it refers to), and checks it: the arithmetic of every line and total, a second invoice with the same number, the order or quote it should match, and bank details that differ from the supplier's earlier invoices. It ends with what is in order and what to verify. It pays and registers nothing; a mail to the supplier about what does not match is drafted or sent only when the person asks for it, and the send waits for their approval."
 ---
 
 # Supplier invoice review
@@ -29,7 +29,7 @@ Write out, in the person's language: the supplier with its VAT number, the invoi
 
 ## The answer
 
-The data, then one line per check: in order, or what differs with the figures. Close with **To verify before paying**, the points the person must settle, or «nothing» when every check passed. Offer, in one line, a mail to the supplier asking about what does not match, written by the rules of the `email-drafting` skill; it is created as a draft or sent only on the person's choice, and that call waits for their approval.
+The data, then one line per check: in order, or what differs with the figures. Close with **To verify before paying**, the points the person must settle, or «nothing» when every check passed. Offer, in one line, a mail to the supplier asking about what does not match, written by the rules of the `email-drafting` skill; it is created as a draft or sent only on the person's choice, and the send waits for their approval.
 
 ## Hard rules
 
